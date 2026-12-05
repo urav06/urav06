@@ -11,23 +11,24 @@ Every day a bot grabs a commit (one of mine, someone I follow, or a stranger's),
 <!-- ENTROPY:START -->
 <div align="center">
 
-<img src="image.png?v=1796261964" alt="Entropy" width="365">
+<img src="image.png?v=1796470265" alt="Entropy" width="365">
 
-### Paranoid Supply Chain Lockdown
+### Sticky Notes For Ghosts
 
-Chaos ███░░░░░░░ 35 · Mood $\color{#2c3e50}{\blacksquare}$ #2c3e50
+Chaos █░░░░░░░░░ 15 · Mood $\color{#2c3e50}{\blacksquare}$ #2c3e50
 
-[srbhr/Resume-Matcher](https://github.com/srbhr/Resume-Matcher) by [@srbhr](https://github.com/srbhr) · [`959e458`](https://github.com/srbhr/Resume-Matcher/commit/959e4587dab33d7ff849d822b8182e11e7669dfc)
+[mattpocock/skills](https://github.com/mattpocock/skills) by [@mattpocock](https://github.com/mattpocock) · [`4536c43`](https://github.com/mattpocock/skills/commit/4536c43243015826ff5a107fa6379f3f2419ae6c)
 
 ~~~
-Merge pull request #1099 from srbhr/chore/lock-and-harden-actions
+handoff: date the document and warn that its claims may be stale (#1554)
 
-chore(ci): lock workflow actions and harden the Docker publish job
+Co-authored-by: Matt Pocock <bot@x>
+Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
 ~~~
 
-Finally, someone treats GitHub Actions with the paranoia they have always deserved. Pinning hashes via a local pre-push hook is peak engineering hygiene that will undoubtedly annoy every contributor within a week.
+Teaching LLMs temporal awareness is like teaching a goldfish about architecture, but adding a timestamp to agent handoffs is a surprisingly pragmatic band-aid. Eventually we will realize we are just writing sticky notes for ghosts, but until then, timestamps feel professional.
 
-<sub>captured 2026-12-03</sub>
+<sub>captured 2026-12-05</sub>
 
 </div>
 <!-- ENTROPY:END -->
