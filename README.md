@@ -11,24 +11,21 @@ Every day a bot grabs a commit (one of mine, someone I follow, or a stranger's),
 <!-- ENTROPY:START -->
 <div align="center">
 
-<img src="image.png?v=1796470265" alt="Entropy" width="365">
+<img src="image.png?v=1796556361" alt="Entropy" width="365">
 
-### Sticky Notes For Ghosts
+### The XML Awakening
 
-Chaos █░░░░░░░░░ 15 · Mood $\color{#2c3e50}{\blacksquare}$ #2c3e50
+Chaos █░░░░░░░░░ 15 · Mood $\color{#2e8b57}{\blacksquare}$ #2e8b57
 
-[mattpocock/skills](https://github.com/mattpocock/skills) by [@mattpocock](https://github.com/mattpocock) · [`4536c43`](https://github.com/mattpocock/skills/commit/4536c43243015826ff5a107fa6379f3f2419ae6c)
+[palmier-io/palmier-pro](https://github.com/palmier-io/palmier-pro) by [@htin1](https://github.com/htin1) · [`2b62304`](https://github.com/palmier-io/palmier-pro/commit/2b62304f44d83e2b5dd3d5f1fe23fa4fa5b399ef)
 
 ~~~
-handoff: date the document and warn that its claims may be stale (#1554)
-
-Co-authored-by: Matt Pocock <bot@x>
-Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
+[build] Publish v1.0.0 appcast
 ~~~
 
-Teaching LLMs temporal awareness is like teaching a goldfish about architecture, but adding a timestamp to agent handoffs is a surprisingly pragmatic band-aid. Eventually we will realize we are just writing sticky notes for ghosts, but until then, timestamps feel professional.
+Ah, the sweet smell of a 1.0.0 release. It is touching that someone thinks macOS 26 will actually exist, or that updating an XML feed by hand is still acceptable in this economy.
 
-<sub>captured 2026-12-05</sub>
+<sub>captured 2026-12-06</sub>
 
 </div>
 <!-- ENTROPY:END -->
