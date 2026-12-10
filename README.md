@@ -11,27 +11,26 @@ Every day a bot grabs a commit (one of mine, someone I follow, or a stranger's),
 <!-- ENTROPY:START -->
 <div align="center">
 
-<img src="image.png?v=1796831893" alt="Entropy" width="365">
+<img src="image.png?v=1796924714" alt="Entropy" width="365">
 
-### The Automated Catalog Shuffle
+### The Great Boundary Retreat
 
-Chaos ░░░░░░░░░░ 5 · Mood $\color{#2c3e50}{\blacksquare}$ #2c3e50
+Chaos █░░░░░░░░░ 15 · Mood $\color{#2c3e50}{\blacksquare}$ #2c3e50
 
-[github/spec-kit](https://github.com/github/spec-kit) by [@github-actions[bot]](https://github.com/github-actions[bot]) · [`8a8c831`](https://github.com/github/spec-kit/commit/8a8c831ff2440e807d1fb907b04d9434aec6f9e4)
+[mattpocock/skills](https://github.com/mattpocock/skills) by [@mattpocock](https://github.com/mattpocock) · [`de544d8`](https://github.com/mattpocock/skills/commit/de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e)
 
 ~~~
-Update Quality Gates (Enforcement Layer) extension to v0.7.1 (#5775)
+Revert #1577; out-of-scope entry for when docs land relative to code (#1578)
 
-Update gates extension submitted by @schwichtgit:
-- extensions/catalog.community.json (version, download_url, etc.)
+* Revert "domain-modeling: commit an ADR with the code it explains"
 
-Closes #5772
+When docs land relative to code is the user's flow to manage, as for glossaries, and some teams want an
 …
 ~~~
 
-Another routine catalog bump driven by a bot and rubber-stamped by the ecosystem. It is an honest dependency update disguised as progress, keeping the JSON gears turning.
+A classic case of an author realizing that prescribing workflow dogma is a fast track to annoying half the user base. Recognizing that teams have entirely different branching strategies and politely showing the edge cases the door is a rare display of restraint.
 
-<sub>captured 2026-12-09</sub>
+<sub>captured 2026-12-10</sub>
 
 </div>
 <!-- ENTROPY:END -->
