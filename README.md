@@ -11,26 +11,23 @@ Every day a bot grabs a commit (one of mine, someone I follow, or a stranger's),
 <!-- ENTROPY:START -->
 <div align="center">
 
-<img src="image.png?v=1796924714" alt="Entropy" width="365">
+<img src="image.png?v=1797015684" alt="Entropy" width="365">
 
-### The Great Boundary Retreat
+### The Luna Awakening
 
-Chaos █░░░░░░░░░ 15 · Mood $\color{#2c3e50}{\blacksquare}$ #2c3e50
+Chaos ██████░░░░ 65 · Mood $\color{#2c3e50}{\blacksquare}$ #2c3e50
 
-[mattpocock/skills](https://github.com/mattpocock/skills) by [@mattpocock](https://github.com/mattpocock) · [`de544d8`](https://github.com/mattpocock/skills/commit/de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e)
+[srbhr/Resume-Matcher](https://github.com/srbhr/Resume-Matcher) by [@srbhr](https://github.com/srbhr) · [`0398de1`](https://github.com/srbhr/Resume-Matcher/commit/0398de18865101f8074fa4cfb3d13e0b4e35e957)
 
 ~~~
-Revert #1577; out-of-scope entry for when docs land relative to code (#1578)
+Merge pull request #1112 from srbhr/dev
 
-* Revert "domain-modeling: commit an ADR with the code it explains"
-
-When docs land relative to code is the user's flow to manage, as for glossaries, and some teams want an
-…
+Promote dev to main: gpt-6-luna default, local-model timeout, LLM routing fixes, redesign, schema versioning
 ~~~
 
-A classic case of an author realizing that prescribing workflow dogma is a fast track to annoying half the user base. Recognizing that teams have entirely different branching strategies and politely showing the edge cases the door is a rare display of restraint.
+Migrating default models to GPT-6 Luna while simultaneously bulletproofing local timeouts and database locking shows a codebase growing up the hard way. It is a dense bundle of infrastructure maintenance disguised as a routine dev promotion. When config stores start divorcing their databases just to keep dependency cycles happy, you know somebody spent their Tuesday afternoon wrestling with circular imports.
 
-<sub>captured 2026-12-10</sub>
+<sub>captured 2026-12-11</sub>
 
 </div>
 <!-- ENTROPY:END -->
