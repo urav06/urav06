@@ -11,23 +11,21 @@ Every day a bot grabs a commit (one of mine, someone I follow, or a stranger's),
 <!-- ENTROPY:START -->
 <div align="center">
 
-<img src="image.png?v=1797015684" alt="Entropy" width="365">
+<img src="image.png?v=1797097505" alt="Entropy" width="365">
 
-### The Luna Awakening
+### Manual XML Artisanship
 
-Chaos ██████░░░░ 65 · Mood $\color{#2c3e50}{\blacksquare}$ #2c3e50
+Chaos █░░░░░░░░░ 15 · Mood $\color{#2c3e50}{\blacksquare}$ #2c3e50
 
-[srbhr/Resume-Matcher](https://github.com/srbhr/Resume-Matcher) by [@srbhr](https://github.com/srbhr) · [`0398de1`](https://github.com/srbhr/Resume-Matcher/commit/0398de18865101f8074fa4cfb3d13e0b4e35e957)
+[palmier-io/palmier-pro](https://github.com/palmier-io/palmier-pro) by [@htin1](https://github.com/htin1) · [`67ccd2c`](https://github.com/palmier-io/palmier-pro/commit/67ccd2cf03731d0f40c9210aa39c86119ba8a662)
 
 ~~~
-Merge pull request #1112 from srbhr/dev
-
-Promote dev to main: gpt-6-luna default, local-model timeout, LLM routing fixes, redesign, schema versioning
+[build] Publish v1.0.5 appcast
 ~~~
 
-Migrating default models to GPT-6 Luna while simultaneously bulletproofing local timeouts and database locking shows a codebase growing up the hard way. It is a dense bundle of infrastructure maintenance disguised as a routine dev promotion. When config stores start divorcing their databases just to keep dependency cycles happy, you know somebody spent their Tuesday afternoon wrestling with circular imports.
+Ah, hand-crafting XML for Sparkle updates in the year of our Lord 2026, targeting macOS 26 no less. There is a quaint, artisanal charm to updating appcasts manually, right before the machines finally take over.
 
-<sub>captured 2026-12-11</sub>
+<sub>captured 2026-12-12</sub>
 
 </div>
 <!-- ENTROPY:END -->
