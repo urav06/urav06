@@ -11,21 +11,26 @@ Every day a bot grabs a commit (one of mine, someone I follow, or a stranger's),
 <!-- ENTROPY:START -->
 <div align="center">
 
-<img src="image.png?v=1797097505" alt="Entropy" width="365">
+<img src="image.png?v=1797181378" alt="Entropy" width="365">
 
-### Manual XML Artisanship
+### The SHA Paper Trail
 
-Chaos █░░░░░░░░░ 15 · Mood $\color{#2c3e50}{\blacksquare}$ #2c3e50
+Chaos █░░░░░░░░░ 10 · Mood $\color{#4a5568}{\blacksquare}$ #4a5568
 
-[palmier-io/palmier-pro](https://github.com/palmier-io/palmier-pro) by [@htin1](https://github.com/htin1) · [`67ccd2c`](https://github.com/palmier-io/palmier-pro/commit/67ccd2cf03731d0f40c9210aa39c86119ba8a662)
+[mattpocock/skills](https://github.com/mattpocock/skills) by [@mattpocock](https://github.com/mattpocock) · [`7dd7987`](https://github.com/mattpocock/skills/commit/7dd7987c1ed67ba8703b93955830fc755546ec21)
 
 ~~~
-[build] Publish v1.0.5 appcast
+README: install one skill at a pinned commit (#1589)
+
+Closes #1587
+
+Co-authored-by: Matt Pocock <bot@x>
+Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
 ~~~
 
-Ah, hand-crafting XML for Sparkle updates in the year of our Lord 2026, targeting macOS 26 no less. There is a quaint, artisanal charm to updating appcasts manually, right before the machines finally take over.
+Pinning an installer to a specific SHA for a single skill is the kind of bureaucratic compliance we usually reserve for enterprise tax software. At least there is a lockfile keeping the ghosts of past commits at bay.
 
-<sub>captured 2026-12-12</sub>
+<sub>captured 2026-12-13</sub>
 
 </div>
 <!-- ENTROPY:END -->
