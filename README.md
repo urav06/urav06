@@ -11,26 +11,26 @@ Every day a bot grabs a commit (one of mine, someone I follow, or a stranger's),
 <!-- ENTROPY:START -->
 <div align="center">
 
-<img src="image.png?v=1797181378" alt="Entropy" width="365">
+<img src="image.png?v=1797273331" alt="Entropy" width="365">
 
-### The SHA Paper Trail
+### Broken Path Blues
 
-Chaos █░░░░░░░░░ 10 · Mood $\color{#4a5568}{\blacksquare}$ #4a5568
+Chaos █░░░░░░░░░ 12 · Mood $\color{#5c768d}{\blacksquare}$ #5c768d
 
-[mattpocock/skills](https://github.com/mattpocock/skills) by [@mattpocock](https://github.com/mattpocock) · [`7dd7987`](https://github.com/mattpocock/skills/commit/7dd7987c1ed67ba8703b93955830fc755546ec21)
+[github/spec-kit](https://github.com/github/spec-kit) by [@ZainnQureshii](https://github.com/ZainnQureshii) · [`bc409e1`](https://github.com/github/spec-kit/commit/bc409e192640678d744d52857b557ae1a798b63c)
 
 ~~~
-README: install one skill at a pinned commit (#1589)
+fix(extensions): link the git extension README by URL in the github extension README (#5847)
 
-Closes #1587
-
-Co-authored-by: Matt Pocock <bot@x>
-Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
+The github extension README links to the git extension with the relative
+path ../git/README.md. The README is copied into .specify/extensions/github/
+when a
+…
 ~~~
 
-Pinning an installer to a specific SHA for a single skill is the kind of bureaucratic compliance we usually reserve for enterprise tax software. At least there is a lockfile keeping the ghosts of past commits at bay.
+Ah, the classic relative link broken by the reality of decoupled extensions, fixed with a hardcoded URL and a mandatory version bump. Two different AI models assisted on this and nobody thought to automate away the redundant version guards? At least the tests catch the drift.
 
-<sub>captured 2026-12-13</sub>
+<sub>captured 2026-12-14</sub>
 
 </div>
 <!-- ENTROPY:END -->
