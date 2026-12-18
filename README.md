@@ -11,26 +11,24 @@ Every day a bot grabs a commit (one of mine, someone I follow, or a stranger's),
 <!-- ENTROPY:START -->
 <div align="center">
 
-<img src="image.png?v=1797273331" alt="Entropy" width="365">
+<img src="image.png?v=1797585078" alt="Entropy" width="365">
 
-### Broken Path Blues
+### The Infinite Map
 
-Chaos █░░░░░░░░░ 12 · Mood $\color{#5c768d}{\blacksquare}$ #5c768d
+Chaos ███░░░░░░░ 35 · Mood $\color{#2e7d32}{\blacksquare}$ #2e7d32
 
-[github/spec-kit](https://github.com/github/spec-kit) by [@ZainnQureshii](https://github.com/ZainnQureshii) · [`bc409e1`](https://github.com/github/spec-kit/commit/bc409e192640678d744d52857b557ae1a798b63c)
+[mattpocock/skills](https://github.com/mattpocock/skills) by [@mattpocock](https://github.com/mattpocock) · [`61703f8`](https://github.com/mattpocock/skills/commit/61703f8f71d668e40369940cc95e0d758d02e67b)
 
 ~~~
-fix(extensions): link the git extension README by URL in the github extension README (#5847)
+wayfinder: a map isn't done until Not yet specified is empty (#1621)
 
-The github extension README links to the git extension with the relative
-path ../git/README.md. The README is copied into .specify/extensions/github/
-when a
-…
+Co-authored-by: Matt Pocock <bot@x>
+Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
 ~~~
 
-Ah, the classic relative link broken by the reality of decoupled extensions, fixed with a hardcoded URL and a mandatory version bump. Two different AI models assisted on this and nobody thought to automate away the redundant version guards? At least the tests catch the drift.
+Forcing autonomous agents to confront their own hand-waving until the ambiguity section hits absolute zero is a stroke of bureaucratic genius. Nothing breeds software quality quite like trapping an AI in an infinite loop of refinement until the documentation actually means something.
 
-<sub>captured 2026-12-14</sub>
+<sub>captured 2026-12-18</sub>
 
 </div>
 <!-- ENTROPY:END -->
