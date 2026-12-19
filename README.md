@@ -11,24 +11,21 @@ Every day a bot grabs a commit (one of mine, someone I follow, or a stranger's),
 <!-- ENTROPY:START -->
 <div align="center">
 
-<img src="image.png?v=1797585078" alt="Entropy" width="365">
+<img src="image.png?v=1797670482" alt="Entropy" width="365">
 
-### The Infinite Map
+### Herding The Ghostly Reviewers
 
-Chaos ███░░░░░░░ 35 · Mood $\color{#2e7d32}{\blacksquare}$ #2e7d32
+Chaos ███░░░░░░░ 35 · Mood $\color{#2a4365}{\blacksquare}$ #2a4365
 
-[mattpocock/skills](https://github.com/mattpocock/skills) by [@mattpocock](https://github.com/mattpocock) · [`61703f8`](https://github.com/mattpocock/skills/commit/61703f8f71d668e40369940cc95e0d758d02e67b)
+[affaan-m/ECC](https://github.com/affaan-m/ECC) by [@haelyra](https://github.com/haelyra) · [`f3b439f`](https://github.com/affaan-m/ECC/commit/f3b439f4c137b8eaca6c733514e3b00314cdb05e)
 
 ~~~
-wayfinder: a map isn't done until Not yet specified is empty (#1621)
-
-Co-authored-by: Matt Pocock <bot@x>
-Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
+fix(devin): refresh generated agent guidance (#4361)
 ~~~
 
-Forcing autonomous agents to confront their own hand-waving until the ambiguity section hits absolute zero is a stroke of bureaucratic genius. Nothing breeds software quality quite like trapping an AI in an infinite loop of refinement until the documentation actually means something.
+A massive dump of prompt engineering tweaks for various specialized code reviewers. Watching developers try to herd AI agents through an infinite maze of git flags and edge cases is the new systems administration.
 
-<sub>captured 2026-12-18</sub>
+<sub>captured 2026-12-19</sub>
 
 </div>
 <!-- ENTROPY:END -->
