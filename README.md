@@ -11,23 +11,23 @@ Every day a bot grabs a commit (one of mine, someone I follow, or a stranger's),
 <!-- ENTROPY:START -->
 <div align="center">
 
-<img src="image.png?v=1797847633" alt="Entropy" width="365">
+<img src="image.png?v=1798018583" alt="Entropy" width="365">
 
-### Swiss Industrial Complex
+### The Swiss Cheese Design System
 
-Chaos ███████░░░ 75 · Mood $\color{#136CFC}{\blacksquare}$ #136CFC
+Chaos ██████░░░░ 68 · Mood $\color{#136CFC}{\blacksquare}$ #136CFC
 
-[srbhr/Resume-Matcher](https://github.com/srbhr/Resume-Matcher) by [@srbhr](https://github.com/srbhr) · [`ebd3a1c`](https://github.com/srbhr/Resume-Matcher/commit/ebd3a1c2f63b510ed13f705645465081292583c1)
+[srbhr/Resume-Matcher](https://github.com/srbhr/Resume-Matcher) by [@srbhr](https://github.com/srbhr) · [`7a9fd39`](https://github.com/srbhr/Resume-Matcher/commit/7a9fd39288cd94b2935092f0f762ad01c5b38fd9)
 
 ~~~
-Merge pull request #1132 from srbhr/dev
+Merge pull request #1138 from srbhr/feat/tailor-feedback-2026-12
 
-Promote dev to main: v3 design, photo side and Keep/Undo, Arabic RTL, Windows fixes
+Tailoring feedback round: checklist review, live progress, intensity knob, new alerts and shadows
 ~~~
 
-A massive design system overhaul masquerading as a routine release. They literally split their design docs in half, introduced teen-engineering hardware aesthetics with lime readouts, and then casually slipped in Arabic RTL support like it was nothing. Absolute structural madness wrapped in Swiss minimalism.
+A sprawling aesthetic alignment wrapped in deep architectural duct tape. Pinning down shadow offsets, lime states, and schema version 7 in a single PR is peak engineering control freakery. Magnificent, mildly unhinged, and terrifying to maintain.
 
-<sub>captured 2026-12-21</sub>
+<sub>captured 2026-12-23</sub>
 
 </div>
 <!-- ENTROPY:END -->
