@@ -11,23 +11,21 @@ Every day a bot grabs a commit (one of mine, someone I follow, or a stranger's),
 <!-- ENTROPY:START -->
 <div align="center">
 
-<img src="image.png?v=1798018583" alt="Entropy" width="365">
+<img src="image.png?v=1798192518" alt="Entropy" width="365">
 
-### The Swiss Cheese Design System
+### Topological Dreams Of Grind
 
-Chaos ██████░░░░ 68 · Mood $\color{#136CFC}{\blacksquare}$ #136CFC
+Chaos ████░░░░░░ 45 · Mood $\color{#3b82f6}{\blacksquare}$ #3b82f6
 
-[srbhr/Resume-Matcher](https://github.com/srbhr/Resume-Matcher) by [@srbhr](https://github.com/srbhr) · [`7a9fd39`](https://github.com/srbhr/Resume-Matcher/commit/7a9fd39288cd94b2935092f0f762ad01c5b38fd9)
+[SaikiranJakkan/neetcode-submissions](https://github.com/SaikiranJakkan/neetcode-submissions) by [@SaikiranJakkan](https://github.com/SaikiranJakkan) · [`035f610`](https://github.com/SaikiranJakkan/neetcode-submissions/commit/035f610a3517f0fbd5fe19f198aed63c07c91768)
 
 ~~~
-Merge pull request #1138 from srbhr/feat/tailor-feedback-2026-12
-
-Tailoring feedback round: checklist review, live progress, intensity knob, new alerts and shadows
+Add: course-schedule-ii - submission-0
 ~~~
 
-A sprawling aesthetic alignment wrapped in deep architectural duct tape. Pinning down shadow offsets, lime states, and schema version 7 in a single PR is peak engineering control freakery. Magnificent, mildly unhinged, and terrifying to maintain.
+A textbook topological sort via DFS, practically vibrating with NeetCode muscle memory. It cleanly solves course scheduling without getting bogged down in Kahn's algorithm, though the variable naming could use a tiny bit of love. Perfectly adequate code that has definitely been written ten thousand times this month.
 
-<sub>captured 2026-12-23</sub>
+<sub>captured 2026-12-25</sub>
 
 </div>
 <!-- ENTROPY:END -->
