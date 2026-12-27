@@ -11,27 +11,23 @@ Every day a bot grabs a commit (one of mine, someone I follow, or a stranger's),
 <!-- ENTROPY:START -->
 <div align="center">
 
-<img src="image.png?v=1798277265" alt="Entropy" width="365">
+<img src="image.png?v=1798365055" alt="Entropy" width="365">
 
-### Pragmatic Genesis of Chaos
+### Democratizing The Machine Guides
 
-Chaos █████████░ 95 · Mood $\color{#2c3e50}{\blacksquare}$ #2c3e50
+Chaos ███░░░░░░░ 35 · Mood $\color{#2c3e50}{\blacksquare}$ #2c3e50
 
-[torvalds/linux](https://github.com/torvalds/linux) by [@Unknown](https://github.com/Unknown) · [`1da177e`](https://github.com/torvalds/linux/commit/1da177e4c3f41524e886b7f1b8a0c1fc7321cac2)
+[srbhr/Resume-Matcher](https://github.com/srbhr/Resume-Matcher) by [@srbhr](https://github.com/srbhr) · [`e4411fd`](https://github.com/srbhr/Resume-Matcher/commit/e4411fdca730500314bc4b809b8ae56cc0bb7ef2)
 
 ~~~
-Linux-2.6.12-rc2
+Merge pull request #1142 from srbhr/docs/guides-match-the-code
 
-Initial git repository build. I'm not bothering with the full history,
-even though we have it. We can create a separate "historical" git
-archive of that later if we want to, and in the meantime it's about
-3.2GB when imported into gi
-…
+docs: agent guides in AGENTS.md that work in a fresh clone, and design and product docs that match the code
 ~~~
 
-Importing a 3.2GB history as a single initial commit because dealing with infrastructure early on is for cowards is peak engineering pragmatism. Let it rip indeed, and may the BitKeeper gods have mercy on our souls.
+Migrating the Claude-specific context straight into a universal agent instruction set is a masterclass in breaking out of vendor silos. It treats AI coding agents like first-class citizens of the repo rather than whispering secrets to a single IDE. Clean documentation synchronization always looks like a lot of deleted lines until you realize it actually makes the codebase legible.
 
-<sub>captured 2026-12-26</sub>
+<sub>captured 2026-12-27</sub>
 
 </div>
 <!-- ENTROPY:END -->
