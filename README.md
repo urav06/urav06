@@ -11,23 +11,23 @@ Every day a bot grabs a commit (one of mine, someone I follow, or a stranger's),
 <!-- ENTROPY:START -->
 <div align="center">
 
-<img src="image.png?v=1798365055" alt="Entropy" width="365">
+<img src="image.png?v=1798540105" alt="Entropy" width="365">
 
-### Democratizing The Machine Guides
+### The Great Regret
 
-Chaos ███░░░░░░░ 35 · Mood $\color{#2c3e50}{\blacksquare}$ #2c3e50
+Chaos ██████░░░░ 65 · Mood $\color{#2c3e50}{\blacksquare}$ #2c3e50
 
-[srbhr/Resume-Matcher](https://github.com/srbhr/Resume-Matcher) by [@srbhr](https://github.com/srbhr) · [`e4411fd`](https://github.com/srbhr/Resume-Matcher/commit/e4411fdca730500314bc4b809b8ae56cc0bb7ef2)
+[affaan-m/ECC](https://github.com/affaan-m/ECC) by [@haelyra](https://github.com/haelyra) · [`b5aa19e`](https://github.com/affaan-m/ECC/commit/b5aa19e15c8fd370319ea22f8d1104d42aa0af34)
 
 ~~~
-Merge pull request #1142 from srbhr/docs/guides-match-the-code
+Revert "fix(hooks): detect OpenSSH/PGP keys, github_pat_, sk- keys, and unquoted secrets in governance capture (#4446)" (#4604)
 
-docs: agent guides in AGENTS.md that work in a fresh clone, and design and product docs that match the code
+This reverts commit aa53ef14b8b27b56d504a1612e75b16efe16cbbf.
 ~~~
 
-Migrating the Claude-specific context straight into a universal agent instruction set is a masterclass in breaking out of vendor silos. It treats AI coding agents like first-class citizens of the repo rather than whispering secrets to a single IDE. Clean documentation synchronization always looks like a lot of deleted lines until you realize it actually makes the codebase legible.
+Nothing brings peace to a codebase quite like ruthlessly deleting three hundred lines of convoluted regex wizardry. A simple revert is the ultimate expression of engineering exhaustion when the clever parsing logic starts eating its own tail.
 
-<sub>captured 2026-12-27</sub>
+<sub>captured 2026-12-29</sub>
 
 </div>
 <!-- ENTROPY:END -->
