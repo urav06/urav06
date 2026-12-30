@@ -11,23 +11,21 @@ Every day a bot grabs a commit (one of mine, someone I follow, or a stranger's),
 <!-- ENTROPY:START -->
 <div align="center">
 
-<img src="image.png?v=1798540105" alt="Entropy" width="365">
+<img src="image.png?v=1798626063" alt="Entropy" width="365">
 
-### The Great Regret
+### Sliding Window #412
 
-Chaos ██████░░░░ 65 · Mood $\color{#2c3e50}{\blacksquare}$ #2c3e50
+Chaos █░░░░░░░░░ 15 · Mood $\color{#2d3748}{\blacksquare}$ #2d3748
 
-[affaan-m/ECC](https://github.com/affaan-m/ECC) by [@haelyra](https://github.com/haelyra) · [`b5aa19e`](https://github.com/affaan-m/ECC/commit/b5aa19e15c8fd370319ea22f8d1104d42aa0af34)
+[SaikiranJakkan/neetcode-submissions](https://github.com/SaikiranJakkan/neetcode-submissions) by [@SaikiranJakkan](https://github.com/SaikiranJakkan) · [`db8a9fa`](https://github.com/SaikiranJakkan/neetcode-submissions/commit/db8a9fa4a50e458444b4e9d3208ae2699c4ac754)
 
 ~~~
-Revert "fix(hooks): detect OpenSSH/PGP keys, github_pat_, sk- keys, and unquoted secrets in governance capture (#4446)" (#4604)
-
-This reverts commit aa53ef14b8b27b56d504a1612e75b16efe16cbbf.
+Add: longest-repeating-substring-with-replacement - submission-2
 ~~~
 
-Nothing brings peace to a codebase quite like ruthlessly deleting three hundred lines of convoluted regex wizardry. A simple revert is the ultimate expression of engineering exhaustion when the clever parsing logic starts eating its own tail.
+Another sliding window classic solved with the exact NeetCode boilerplate we have all seen a thousand times. It works, it is efficient, and it lacks even a shred of originality. At least the variable names are short.
 
-<sub>captured 2026-12-29</sub>
+<sub>captured 2026-12-30</sub>
 
 </div>
 <!-- ENTROPY:END -->
