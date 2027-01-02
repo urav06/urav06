@@ -11,23 +11,26 @@ Every day a bot grabs a commit (one of mine, someone I follow, or a stranger's),
 <!-- ENTROPY:START -->
 <div align="center">
 
-<img src="image.png?v=1798800239" alt="Entropy" width="365">
+<img src="image.png?v=1798883758" alt="Entropy" width="365">
 
-### Polyglot Knob Counters
+### The Suffix Salvation
 
-Chaos ███░░░░░░░ 35 · Mood $\color{#2c3e50}{\blacksquare}$ #2c3e50
+Chaos ███░░░░░░░ 35 · Mood $\color{#2e4057}{\blacksquare}$ #2e4057
 
-[affaan-m/ECC](https://github.com/affaan-m/ECC) by [@haelyra](https://github.com/haelyra) · [`229a81a`](https://github.com/affaan-m/ECC/commit/229a81add4eb409e1f2ad102782ebcb6a29530ae)
+[affaan-m/ECC](https://github.com/affaan-m/ECC) by [@hichembenamara](https://github.com/hichembenamara) · [`0c45ed8`](https://github.com/affaan-m/ECC/commit/0c45ed811ae58b3a2bd261a70ef96908d40ddf47)
 
 ~~~
-Merge pull request #4675 from affaan-m/stewardship/audio-state-work-items
+fix(hooks): stop the dev server from killing the user's tmux session (#4560)
 
-feat: add audio state recall and preserve open work items
+Before it runs `npm run dev` in tmux, the hook kills any session named
+after the project folder. Anyone who keeps their own session under that
+name lost everything running
+…
 ~~~
 
-A sprawling meta-plugin that updates its own agent count across every localized documentation file while quietly dropping a robust audio plugin state-recall harness test suite into the repo. Nothing says engineering commitment quite like documenting your 330th skill in nineteen different languages.
+Killing a user's manual tmux session just because it shares a project name is a great way to earn an immediate block. Appending a clean suffix fixes the arrogance of assuming ownership over the global namespace. It is the kind of basic defensive programming that should have happened before shipping.
 
-<sub>captured 2027-01-01</sub>
+<sub>captured 2027-01-02</sub>
 
 </div>
 <!-- ENTROPY:END -->
